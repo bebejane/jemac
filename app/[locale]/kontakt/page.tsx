@@ -23,7 +23,7 @@ export default async function ContactPage({ params }: PageProps) {
 
 	if (!contact) return notFound();
 	const { title, sections, footer, header } = contact;
-	console.log(sections);
+
 	return (
 		<>
 			<Article title={title} header={header as HeaderRecord}>

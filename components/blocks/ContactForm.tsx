@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { useForm } from 'react-hook-form';
+import { useForm, type Resolver } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { useTranslations } from 'next-intl';
@@ -51,7 +51,7 @@ export default function ContactForm({ className }: Props) {
 		reset,
 		formState: { errors },
 	} = useForm<FormValues>({
-		resolver: zodResolver(schema),
+		resolver: zodResolver(schema) as unknown as Resolver<FormValues>,
 		defaultValues: {
 			problemType: '',
 			name: '',
@@ -166,9 +166,7 @@ export default function ContactForm({ className }: Props) {
 					className={cn({ [s.invalid]: !!errors.articleNumber })}
 					{...register('articleNumber')}
 				/>
-				{errors.articleNumber && (
-					<span className='form-error'>{errors.articleNumber.message}</span>
-				)}
+				{errors.articleNumber && <span className='form-error'>{errors.articleNumber.message}</span>}
 			</div>
 
 			<div className={s.field}>
