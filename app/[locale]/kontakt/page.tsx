@@ -23,19 +23,23 @@ export default async function ContactPage({ params }: PageProps) {
 
 	if (!contact) return notFound();
 	const { title, sections, footer, header } = contact;
-
+	console.log(sections);
 	return (
 		<>
 			<Article title={title} header={header as HeaderRecord}>
-				{sections.map((section) => (
-					<Section
-						key={section.id}
-						project={section.referenceProject as ProjectRecord}
-						headline={section.headline}
-						text={section.text}
-						image={section.image as FileField}
-					/>
-				))}
+				{sections
+					.filter((s) =>
+						s.sectionId === 'contact_form' && process.env.NODE_ENV === 'production' ? false : true,
+					)
+					.map((section) => (
+						<Section
+							key={section.id}
+							project={section.referenceProject as ProjectRecord}
+							headline={section.headline}
+							text={section.text}
+							image={section.image as FileField}
+						/>
+					))}
 			</Article>
 			<Footer footer={footer as FooterRecord} />
 			<DraftMode url={draftUrl} path={getPathname({ locale, href: { pathname: '/kontakt' } })} />

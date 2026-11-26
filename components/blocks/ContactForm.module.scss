@@ -1,0 +1,124 @@
+.form {
+	display: grid;
+	grid-template-columns: 1fr;
+	column-gap: var(--gutter);
+	width: 100%;
+	margin-top: var(--space-small);
+	padding-top: var(--space-small);
+	border-top: var(--line);
+	text-align: left;
+
+	@include mq($from: desktop) {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+
+.field {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+
+	label {
+		margin: 1em 0 0.4em;
+		font-family: var(--label-font);
+		font-size: 0.8rem;
+		font-variation-settings: var(--font-weight-bold);
+		letter-spacing: 0.02em;
+		color: var(--foreground);
+	}
+
+	input,
+	select,
+	textarea {
+		width: 100%;
+		padding: 0.7em 0.8em;
+		font-family: var(--body-font);
+		font-size: 1rem;
+		line-height: var(--line-height);
+		color: var(--foreground);
+		background-color: var(--white);
+		border: var(--line);
+		border-radius: 0;
+		transition:
+			border-color 0.2s,
+			background-color 0.2s;
+
+		&:focus {
+			border-color: var(--foreground);
+			outline: none;
+		}
+	}
+
+	select {
+		padding-right: 2.5em;
+	}
+
+	textarea {
+		min-height: 7rem;
+		resize: vertical;
+	}
+
+	input[type='date'] {
+		min-height: 2.9em;
+	}
+
+	.invalid,
+	& input[aria-invalid='true'],
+	& select[aria-invalid='true'],
+	& textarea[aria-invalid='true'] {
+		border-color: var(--red);
+	}
+
+	:global(.form-error) {
+		margin-top: 0.4em;
+	}
+}
+
+.full {
+	grid-column: 1 / -1;
+}
+
+.actions {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	margin-top: var(--space);
+}
+
+.submit {
+	flex: 0 0 auto;
+	margin-top: 0;
+	padding: 0.9em 2.2em;
+	border: 0;
+	background-color: var(--foreground);
+	color: var(--white);
+	font-family: var(--label-font);
+	font-size: 0.8rem;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+
+	&:hover:not([disabled]) {
+		background-color: var(--red);
+		color: var(--white);
+	}
+}
+
+.success,
+.error {
+	margin: 0 0 0 1rem;
+	font-size: 0.85rem;
+	line-height: var(--line-height);
+
+	@include mq($until: tablet) {
+		flex: 0 0 100%;
+		margin: 1rem 0 0;
+	}
+}
+
+.success {
+	color: var(--green);
+}
+
+.error {
+	color: var(--red);
+}

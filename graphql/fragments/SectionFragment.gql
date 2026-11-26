@@ -34,6 +34,9 @@ fragment SectionFragment on SectionRecord {
 				text
 				url
 			}
+			... on ContactFormRecord {
+				id
+			}
 		}
 		links
 		value

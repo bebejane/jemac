@@ -43,6 +43,103 @@
 			"fi": "Sulje"
 		}
 	},
+	"ContactForm": {
+		"problemType": {
+			"en": "Type of problem",
+			"sv": "Typ av problem",
+			"fi": "Ongelman tyyppi"
+		},
+		"selectProblem": {
+			"en": "Select type of problem",
+			"sv": "Välj typ av problem",
+			"fi": "Valitse ongelman tyyppi"
+		},
+		"support": {
+			"en": "Support",
+			"sv": "Support",
+			"fi": "Tuki"
+		},
+		"securityRisk": {
+			"en": "Security risk",
+			"sv": "Säkerhetsrisk",
+			"fi": "Turvallisuusriski"
+		},
+		"complaint": {
+			"en": "Complaint",
+			"sv": "Reklamation",
+			"fi": "Valitus"
+		},
+		"name": {
+			"en": "Name",
+			"sv": "Namn",
+			"fi": "Nimi"
+		},
+		"email": {
+			"en": "Email",
+			"sv": "E-post",
+			"fi": "Sähköposti"
+		},
+		"organization": {
+			"en": "Organization",
+			"sv": "Organisation",
+			"fi": "Organisaatio"
+		},
+		"product": {
+			"en": "Product",
+			"sv": "Produkt",
+			"fi": "Tuote"
+		},
+		"articleNo": {
+			"en": "Article number",
+			"sv": "Artikelnummer",
+			"fi": "Tuotenumero"
+		},
+		"serialNo": {
+			"en": "Serial number",
+			"sv": "Serienummer",
+			"fi": "Sarjanumero"
+		},
+		"problemDescription": {
+			"en": "Problem description",
+			"sv": "Problembeskrivning",
+			"fi": "Ongelman kuvaus"
+		},
+		"dateDiscovery": {
+			"en": "Date of discovery",
+			"sv": "Datum för upptäckt",
+			"fi": "Havaitsemispäivämäärä"
+		},
+		"submit": {
+			"en": "Send",
+			"sv": "Skicka",
+			"fi": "Lähetä"
+		},
+		"sending": {
+			"en": "Sending…",
+			"sv": "Skickar…",
+			"fi": "Lähetetään…"
+		},
+		"success": {
+			"en": "Thank you! We have received your request and will get back to you shortly.",
+			"sv": "Tack! Vi har tagit emot ditt ärende och återkommer inom kort.",
+			"fi": "Kiitos! Olemme vastaanottaneet pyyntösi ja palaamme asiaan pian."
+		},
+		"error": {
+			"en": "Something went wrong. Please try again.",
+			"sv": "Något gick fel. Försök igen.",
+			"fi": "Jotain meni pieleen. Yritä uudelleen."
+		},
+		"required": {
+			"en": "This field is required",
+			"sv": "Fältet är obligatoriskt",
+			"fi": "Kenttä on pakollinen"
+		},
+		"invalidEmail": {
+			"en": "Enter a valid email address",
+			"sv": "Ange en giltig e-postadress",
+			"fi": "Anna kelvollinen sähköpostiosoite"
+		}
+	},
 	"Offer": {
 		"services": {
 			"en": "Services",

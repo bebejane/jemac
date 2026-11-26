@@ -5,3 +5,4 @@ export { default as VideoInternal } from './VideoInternal';
 export { default as ExpandableList } from './ExpandableList';
 export { default as ImageGallery } from './ImageGallery';
 export { default as Button } from './Button';
+export { default as ContactForm } from './ContactForm';
