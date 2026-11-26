@@ -1,10 +1,10 @@
 {
   "files.exclude": {
-    "**/.jj": false,
-    "node_modules": false,
-    "@types": false,
-    ".next": false,
-    ".vercel": false,
-    ".vscode": false
+    "**/.jj": true,
+    "node_modules": true,
+    "@types": true,
+    ".next": true,
+    ".vercel": true,
+    ".vscode": true
   }
 }
