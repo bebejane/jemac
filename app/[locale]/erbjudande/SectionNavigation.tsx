@@ -29,7 +29,6 @@ export default function SectionNavigation({
 
 	useEffect(() => {
 		const observer = new IntersectionObserver((entries) => {
-			console.log('observe');
 			entries.forEach((entry) => {
 				if (entry.isIntersecting) {
 					setSections((prev) => {
@@ -68,6 +67,15 @@ export default function SectionNavigation({
 					href={{
 						pathname: `/erbjudande`,
 						hash: stripStega(id),
+					}}
+					onClick={(e) => {
+						e.preventDefault();
+						document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+						setSections((prev) => {
+							return prev.map((section) => {
+								return { ...section, active: section.id === id };
+							});
+						});
 					}}
 				>
 					{title}

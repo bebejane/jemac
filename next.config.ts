@@ -11,15 +11,13 @@ const nextConfig: NextConfig = {
 		silenceDeprecations: ['legacy-js-api', 'import', 'global-builtin', 'mixed-decls'],
 		prependData: `
 			@use "sass:math";
-    	@import "./styles/mediaqueries";
+    	@import "@/styles/mediaqueries";
   	`,
 	},
 	typescript: {
 		ignoreBuildErrors: true,
 	},
-	eslint: {
-		ignoreDuringBuilds: true,
-	},
+	devIndicators: false,
 	webpack: (config) => {
 		config.module.exprContextCritical = false;
 		config.resolve.alias['datocms.config'] = path.join(__dirname, 'datocms.config.ts');
